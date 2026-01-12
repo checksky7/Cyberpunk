@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Cyberpunk Particle Interaction System",
+  "description": "A high-performance Three.js particle system driven by MediaPipe hand tracking, featuring cyberpunk aesthetics, text morphing, and gesture-based interactions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
